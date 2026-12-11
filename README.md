@@ -72,6 +72,6 @@
 
 Bu depo yalnızca **AetherBoost Tweak** uygulamasının resmi kurulum ve güncelleme paketlerini dağıtmak için kullanılır; uygulama **kapalı kaynaklıdır**.
 
-> **Copyright © 2026 Yiğit Ömer Çelik. Tüm Hakları Saklıdır (All Rights Reserved).**
+> **Copyright © 2026 AetherBoost Tweak Tüm Hakları Saklıdır (All Rights Reserved).**
 >
 > Yazılı izin olmadan yazılımın kaynak kodunu elde etmeye çalışmak, tersine mühendislik (reverse engineering) yapmak, değiştirmek, kopyalamak veya yeniden dağıtmak yasaktır. Ayrıntılar için [LICENSE](./LICENSE) dosyasına bakın.
