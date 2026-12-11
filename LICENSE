@@ -1,7 +1,139 @@
-AetherBoost Tweak - Proprietary Software License
+================================================================================
+AetherBoost Tweak - Proprietary Software License & End-User License Agreement
 Copyright (c) 2026 Aether Boost Tweak. All Rights Reserved.
+================================================================================
 
-Bu yazılım ve derlenmiş tüm kurulum dosyaları kapalı kaynaklıdır; tüm telif hakları geliştiricisine aittir.
-Yazılı izin olmadan tersine mühendislik (reverse engineering) yapılması, değiştirilmesi, kopyalanması veya yeniden dağıtılması yasaktır.
+Bu yazılımı indirerek, kurarak, kopyalayarak veya çalıştırarak aşağıdaki şartları
+kabul etmiş sayılırsınız. Bu şartları kabul etmiyorsanız yazılımı kurmayın ve
+sisteminizden tamamen kaldırın.
 
-This software and all associated binaries are proprietary. Unauthorized copying, reverse engineering, modification, or redistribution is strictly prohibited.
+--------------------------------------------------------------------------------
+BÖLÜM 1: TÜRKÇE — KAPALI KAYNAK YAZILIM LİSANSI VE KULLANIM KOŞULLARI (EULA)
+--------------------------------------------------------------------------------
+
+1. FİKRİ MÜLKİYET VE SAHİPLİK
+AetherBoost Tweak yazılımı; tüm derlenmiş ikili dosyaları (.exe, kurulum
+paketleri), arayüz tasarımları, görselleri, metinleri, yapılandırma yapıları,
+optimizasyon profilleri, ticari adı ve logosu ile birlikte kapalı kaynaklı
+(proprietary) bir yazılımdır. Yazılım üzerindeki tüm telif hakları ve fikri
+mülkiyet hakları münhasıran Aether Boost Tweak'e aittir. Yazılım satılmaz,
+yalnızca bu sözleşme kapsamında sınırlı kullanım için lisanslanır.
+
+2. SINIRLI KULLANIM LİSANSI
+Aether Boost Tweak, size yazılımı yalnızca bu sözleşme şartlarına ve (varsa)
+geçerli lisans/aktivasyon koşullarınıza uygun olarak kişisel bilgisayarınızda
+kurma ve çalıştırma konusunda münhasır olmayan, devredilemez ve geri alınabilir
+sınırlı bir kullanım hakkı tanır.
+
+3. KESİN YASAKLAR
+Aether Boost Tweak'in önceden verilmiş açık ve yazılı izni olmaksızın aşağıdaki
+işlemlerin tamamı kesinlikle yasaktır:
+  a) Kaynak Kodu ve Tersine Mühendislik: Yazılımı veya herhangi bir bileşenini
+     tersine mühendisliğe (reverse engineering) tabi tutmak, kaynak koduna
+     dönüştürmek (decompile), parçalarına ayırmak (disassemble), ikili dosya
+     üzerinde yama (patch/crack) yapmak veya kaynak kodunu elde etmeye çalışmak.
+  b) Güvenlik ve Lisans Korumasını Aşma: Lisans doğrulama, donanım kimliği
+     (HWID), imza doğrulama veya otomatik güncelleme güvenlik mekanizmalarını
+     devre dışı bırakmak, atlatmak, taklit etmek ya da sahte anahtar üretmek.
+  c) Yeniden Dağıtım ve Ticari Kullanım: Yazılımı başka sitelere, sunuculara
+     veya depolara yeniden yüklemek (re-upload / mirror), başka paketlerin içine
+     gömmek, değiştirmek, kiralama/alt lisanslama yapmak veya izinsiz satmak.
+  d) Marka ve Telif İhlali: Yazılım içindeki telif hakkı bildirimlerini, lisans
+     metinlerini, dijital imzaları veya Aether Boost Tweak marka unsurlarını
+     silmek, gizlemek ya da başka bir ad altında yeniden markalamak (rebrand).
+
+4. SİSTEM DEĞİŞİKLİKLERİ, GARANTİ REDDİ ("OLDUĞU GİBİ") VE SORUMLULUK SINIRI
+AetherBoost Tweak; Windows kayıt defteri, sistem hizmetleri, güç planları, ağ
+ve performans parametreleri üzerinde değişiklikler gerçekleştiren bir sistem
+optimizasyon aracıdır.
+  a) Yazılım herhangi bir açık veya zımni garanti olmaksızın "OLDUĞU GİBİ"
+     (AS IS) ve "MEVCUT OLDUĞU ŞEKLİYLE" sunulmaktadır.
+  b) Herhangi bir optimizasyon uygulamadan önce Windows Sistem Geri Yükleme
+     Noktası oluşturmak ve önemli verilerinizi yedeklemek kullanıcının
+     sorumluluğundadır.
+  c) Aether Boost Tweak; yazılımın kullanımından veya kullanılamamasından
+     doğabilecek veri kaybı, sistem kararsızlığı, donanım/sürücü uyumsuzluğu,
+     üçüncü parti yazılım veya oyun anti-cheat sistemleriyle yaşanabilecek
+     çakışmalar dahil hiçbir doğrudan, dolaylı, arızi veya netice kabilinden
+     zarardan sorumlu tutulamaz.
+
+5. GÜNCELLEMELER
+Yazılım, resmi kanallar üzerinden otomatik veya manuel güncellemeler sunabilir.
+Tüm güncellemeler, yamalar ve yeni sürümler, aksi yazılı olarak belirtilmedikçe
+bu lisans sözleşmesine tabidir.
+
+6. İHLAL VE FESİH
+Bu sözleşmenin herhangi bir maddesini ihlal etmeniz halinde kullanım hakkınız
+herhangi bir bildirime gerek kalmaksızın kendiliğinden sona erer. Fesih halinde
+yazılımın elinizdeki tüm kopyalarını derhal silmekle yükümlüsünüz. Geliştirici,
+5846 sayılı Fikir ve Sanat Eserleri Kanunu (FSEK) ve uluslararası telif hakkı
+anlaşmaları kapsamında tüm hukuki ve cezai başvuru haklarını saklı tutar.
+
+7. BÖLÜNEBİLİRLİK
+Bu sözleşmenin herhangi bir hükmünün yetkili bir mahkemece geçersiz sayılması,
+kalan diğer hükümlerin geçerliliğini etkilemez.
+
+--------------------------------------------------------------------------------
+SECTION 2: ENGLISH — PROPRIETARY SOFTWARE LICENSE & EULA
+--------------------------------------------------------------------------------
+
+By downloading, installing, copying, or executing AetherBoost Tweak, you agree
+to be bound by the terms of this Agreement. If you do not agree, do not install
+or use the Software and remove all copies from your system.
+
+1. INTELLECTUAL PROPERTY & OWNERSHIP
+AetherBoost Tweak, including all compiled binaries, installers, user interface
+elements, graphics, documentation, optimization profiles, trademarks, and trade
+names (collectively, the "Software"), is proprietary software. All title,
+copyright, and intellectual property rights in and to the Software remain the
+exclusive property of Aether Boost Tweak. The Software is licensed, not sold.
+
+2. GRANT OF LIMITED LICENSE
+Subject to your compliance with this Agreement and any applicable license or
+activation terms, Aether Boost Tweak grants you a limited, non-exclusive,
+non-transferable, revocable license to install and run the Software solely for
+personal use on your compatible Windows system.
+
+3. STRICT RESTRICTIONS
+Without prior express written permission from Aether Boost Tweak, you shall NOT:
+  a) Reverse engineer, decompile, disassemble, patch, crack, or otherwise
+     attempt to derive the source code or underlying architecture of the
+     Software.
+  b) Bypass, disable, tamper with, or circumvent any license activation,
+     hardware ID (HWID) binding, cryptographic signature verification, or
+     update integrity mechanisms.
+  c) Copy, modify, adapt, repackage, mirror, host, redistribute, rent, lease,
+     sublicense, or commercially sell the Software in whole or in part.
+  d) Remove, obscure, or alter any copyright notices, proprietary legends,
+     branding, or license files included in the Software.
+
+4. SYSTEM MODIFICATIONS, DISCLAIMER OF WARRANTY ("AS IS") & LIABILITY LIMITATION
+AetherBoost Tweak modifies Windows system settings, registry keys, services,
+power plans, and network parameters.
+  a) THE SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE", WITHOUT WARRANTY OF
+     ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF
+     MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, OR NON-INFRINGEMENT.
+  b) You are solely responsible for creating a System Restore Point and backing
+     up critical data prior to applying any tweaks.
+  c) IN NO EVENT SHALL AETHER BOOST TWEAK BE LIABLE FOR ANY DIRECT, INDIRECT,
+     INCIDENTAL, SPECIAL, OR CONSEQUENTIAL DAMAGES, INCLUDING DATA LOSS, SYSTEM
+     INSTABILITY, HARDWARE/DRIVER CONFLICTS, OR THIRD-PARTY / ANTI-CHEAT ISSUES
+     ARISING FROM THE USE OR INABILITY TO USE THE SOFTWARE.
+
+5. UPDATES
+Any patches, updates, or new releases provided by Aether Boost Tweak are
+governed by this Agreement unless accompanied by a separate license.
+
+6. TERMINATION & ENFORCEMENT
+This license terminates automatically without notice if you breach any term of
+this Agreement. Upon termination, you must immediately destroy all copies of
+the Software. Aether Boost Tweak reserves all legal rights and remedies under
+applicable national and international copyright laws.
+
+7. SEVERABILITY
+If any provision of this Agreement is held unenforceable, the remaining
+provisions shall remain in full force and effect.
+
+================================================================================
+Copyright (c) 2026 Aether Boost Tweak. All Rights Reserved.
+================================================================================
